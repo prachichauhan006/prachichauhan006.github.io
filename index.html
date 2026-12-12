@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="Prachi Chauhan — Python Backend Developer and AI Engineer building backend systems, vector search and AI-powered developer tools.">
+<title>Prachi Chauhan | Python Backend & AI Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b16;--panel:#10172a;--panel2:#121d34;--text:#edf2ff;--muted:#9ba9c7;--line:rgba(160,180,230,.16);--blue:#66a6ff;--violet:#a78bfa;--cyan:#69e0db;--shadow:0 24px 70px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(circle at 80% 0%,rgba(82,95,190,.13),transparent 32%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:fixed;z-index:20;inset:0 0 auto;background:rgba(8,11,22,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 20px "Space Grotesk";letter-spacing:-.6px}.brand span{color:var(--blue)}.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:white}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:7px 11px}
+#hero{min-height:760px;height:100vh;max-height:950px;display:flex;align-items:center;position:relative;overflow:hidden;padding:110px 0 70px}.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(115,145,210,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(115,145,210,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 90%)}#scene{position:absolute;inset:0;width:100%;height:100%;opacity:.8}.hero-content{position:relative;z-index:2;max-width:720px}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid var(--line);border-radius:30px;color:#c4d1ed;background:rgba(18,29,52,.7);font-size:13px}.dot{width:7px;height:7px;background:#62dfb2;border-radius:50%;box-shadow:0 0 12px #62dfb2}h1,h2,h3,p{margin-top:0}h1{font:700 clamp(46px,7vw,82px)/1.04 "Space Grotesk";letter-spacing:-3px;margin:25px 0 14px}h1 span,.gradient{background:linear-gradient(100deg,var(--blue),var(--violet) 60%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.role{font:600 clamp(20px,3vw,29px) "Space Grotesk";color:#c4d1ed;min-height:1.6em}.hero-desc{color:var(--muted);font-size:17px;max-width:620px;margin:20px 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--line);border-radius:11px;font-weight:700;font-size:14px;transition:.25s;background:rgba(255,255,255,.035)}.btn.primary{border:0;background:linear-gradient(100deg,#438cf4,#8768e9);box-shadow:0 10px 30px rgba(91,130,255,.22)}.btn:hover{transform:translateY(-3px);border-color:var(--blue)}.hero-note{margin-top:35px;color:#8292b2;font-size:13px}.hero-note b{color:#d9e5ff;font-weight:600}
+section{padding:100px 0}.section-kicker{color:var(--blue);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:9px}.section-title{font:700 clamp(30px,4vw,43px) "Space Grotesk";letter-spacing:-1.2px;margin-bottom:10px}.section-desc{color:var(--muted);max-width:670px;margin-bottom:38px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:-48px;position:relative;z-index:3}.stat{padding:22px;background:rgba(16,23,42,.88);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(12px)}.stat strong{display:block;font:700 32px "Space Grotesk";color:#a8c7ff}.stat span{font-size:13px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(19,29,52,.92),rgba(13,19,36,.94));border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:var(--shadow)}.panel p{color:var(--muted);margin-bottom:0}.quickfacts{display:grid;gap:15px}.fact{padding-bottom:13px;border-bottom:1px solid var(--line)}.fact:last-child{border:0;padding:0}.fact small{display:block;color:#8292b2;font-size:12px}.fact b{font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill h3{font:600 17px "Space Grotesk";margin-bottom:14px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:12px;color:#c7d4f0;border:1px solid rgba(130,160,220,.18);background:rgba(94,139,225,.08);padding:6px 10px;border-radius:7px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{position:relative;overflow:hidden;transition:.25s}.project:before{content:"";position:absolute;width:220px;height:220px;right:-120px;top:-130px;border-radius:50%;background:rgba(103,143,255,.13);filter:blur(2px)}.project:hover{transform:translateY(-5px);border-color:rgba(105,166,255,.48)}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:17px}.label{font-size:11px;color:#b8caff;background:rgba(103,143,255,.12);border:1px solid rgba(103,143,255,.25);padding:5px 9px;border-radius:20px}.project h3{font:700 23px "Space Grotesk";margin-bottom:7px}.project .stackline{color:var(--cyan);font-size:12px;font-weight:600;margin-bottom:16px}.project p,.project li{color:var(--muted);font-size:14px}.project ul{padding-left:19px;margin:12px 0 18px}.project li{margin-bottom:8px}.project .chips{margin-top:18px}.project-link{display:inline-block;color:#91baff;font-weight:700;font-size:13px;margin-top:20px}.project-link:hover{color:white}
+.more-projects{text-align:center;margin-top:28px}.more-projects p{color:var(--muted);font-size:14px;margin-bottom:15px}
+.timeline{border-left:1px solid rgba(120,155,230,.35);padding-left:25px;margin-left:7px}.timeline-item{position:relative;margin-bottom:20px}.timeline-item:before{content:"";position:absolute;left:-32px;top:29px;width:12px;height:12px;background:var(--blue);border-radius:50%;box-shadow:0 0 15px var(--blue)}.date{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.5px}.timeline h3{font:600 19px "Space Grotesk";margin:5px 0}.timeline p{color:var(--muted);font-size:14px;margin-bottom:0}.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.certs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.cert{padding:10px 13px;border:1px solid var(--line);border-radius:10px;color:#c3d0eb;font-size:13px;background:rgba(255,255,255,.025)}
+.contact-box{text-align:center;padding:48px 24px;background:radial-gradient(circle at 50% 0%,rgba(108,126,255,.16),transparent 60%),var(--panel);border:1px solid var(--line);border-radius:22px}.contact-box p{color:var(--muted);max-width:550px;margin:0 auto 24px}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{padding:28px 0;border-top:1px solid var(--line);color:#7f8eac;font-size:12px;text-align:center}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0c1222;padding:18px 5%;flex-direction:column;gap:13px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.stats{grid-template-columns:repeat(2,1fr)}.about-grid,.skills{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}#hero{min-height:700px;height:auto}.hero-content{padding-top:50px}}
+@media(max-width:560px){section{padding:76px 0}.about-grid,.skills,.edu-grid{grid-template-columns:1fr}.stats{gap:9px}.stat{padding:16px}.stat strong{font-size:27px}h1{letter-spacing:-2px}.hero-desc{font-size:15px}.panel{padding:21px}.project h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#hero">prachi<span>.</span></a><div class="links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div><button class="menu" id="menu" aria-label="Toggle navigation">Menu</button></div></nav>
+<header id="hero"><div class="hero-grid"></div><canvas id="scene"></canvas><div class="wrap"><div class="hero-content">
+<div class="eyebrow"><span class="dot"></span> Open to SDE &amp; AI Engineering internships</div>
+<h1>Hi, I'm <span>Prachi Chauhan.</span></h1>
+<div class="role"><span id="typing">Python Backend Developer</span></div>
+<p class="hero-desc">I build practical backend systems and AI-powered applications — from vector search and RAG pipelines to developer productivity tools.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="mailto:prachisisodia222@gmail.com">Let's connect</a><a class="btn" href="https://github.com/prachichauhan006" target="_blank" rel="noopener">GitHub ↗</a></div>
+<div class="hero-note">B.Tech CSE · AKTU · <b>Class of 2027</b> · India</div>
+</div></div></header>
+<main>
+<div class="wrap stats reveal">
+<div class="stat"><strong>20+</strong><span>Public GitHub projects</span></div>
+<div class="stat"><strong>300+</strong><span>LeetCode problems solved</span></div>
+<div class="stat"><strong>7.6</strong><span>B.Tech CGPA</span></div>
+<div class="stat"><strong>2027</strong><span>Graduation year</span></div>
+</div>
+<section id="about" class="wrap reveal"><div class="section-kicker">A little about me</div><h2 class="section-title">Building things that <span class="gradient">make an impact.</span></h2><p class="section-desc">A curious engineer who enjoys solving problems and turning ideas into useful software.</p>
+<div class="about-grid"><div class="panel"><p>I'm a final-year Computer Science and Engineering student at Dr. A.P.J. Abdul Kalam Technical University (AKTU). My primary focus is Python backend development with FastAPI, while exploring AI engineering, vector databases, retrieval-augmented generation and LLM-powered workflows. I have built 20+ projects available on GitHub, and I enjoy learning by building, testing and improving real applications.</p></div><div class="panel quickfacts"><div class="fact"><small>FOCUS</small><b>Backend Engineering · AI Applications</b></div><div class="fact"><small>PRIMARY LANGUAGE</small><b>Python</b></div><div class="fact"><small>LOCATION</small><b>Uttar Pradesh, India</b></div><div class="fact"><small>LOOKING FOR</small><b>Software Development &amp; AI roles</b></div></div></div>
+</section>
+<section id="skills" class="wrap reveal"><div class="section-kicker">Technical toolkit</div><h2 class="section-title">Skills &amp; technologies</h2><p class="section-desc">Core technologies I work with in software development and AI projects.</p>
+<div class="skills">
+<div class="panel skill"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Java</span></div></div>
+<div class="panel skill"><h3>Backend &amp; Databases</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">SQLite</span></div></div>
+<div class="panel skill"><h3>AI &amp; Tools</h3><div class="chips"><span class="chip">LLMs &amp; RAG</span><span class="chip">LangChain</span><span class="chip">Ollama</span><span class="chip">Git &amp; GitHub</span></div></div>
+</div></section>
+<section id="projects" class="wrap reveal"><div class="section-kicker">Selected work</div><h2 class="section-title">Featured <span class="gradient">projects.</span></h2><p class="section-desc">Two projects that showcase my interests in search infrastructure, backend engineering and AI-powered developer tools. More projects are available on my GitHub.</p>
+<div class="projects">
+<article class="panel project"><div class="project-top"><span class="label">01 · AI / Search Infrastructure</span><span class="label">Python</span></div><h3>VectorDB</h3><div class="stackline">Python · FastAPI · NumPy · Ollama · LangChain</div><p>A vector database built from scratch, bringing multiple nearest-neighbour search approaches together with a local RAG pipeline.</p><ul><li>Implements HNSW, KD-Tree and Brute Force search with cosine, Euclidean and Manhattan distance metrics.</li><li>Supports document chunking, 768-dimensional Ollama embeddings and retrieval-grounded answers with a local LLM.</li><li>Includes REST APIs, atomic JSON snapshots, a LangChain retriever and an interactive 2D PCA visualization.</li><li>In a benchmark using 3,000 vectors, HNSW averaged 1.73 ms per query with 0.94 recall@10.</li></ul><div class="chips"><span class="chip">HNSW</span><span class="chip">Vector Search</span><span class="chip">RAG</span><span class="chip">Ollama</span><span class="chip">FastAPI</span></div><a class="project-link" href="https://github.com/prachichauhan006/vectordb-python" target="_blank" rel="noopener">View source code on GitHub ↗</a></article>
+<article class="panel project"><div class="project-top"><span class="label">02 · Full-stack Developer Tool</span><span class="label">In development</span></div><h3>DevPulse</h3><div class="stackline">React · FastAPI · PostgreSQL · Redis · GitHub API</div><p>A GitHub analytics dashboard that helps developers understand repository activity, pull request performance and code health.</p><ul><li>Connects GitHub accounts using OAuth state validation and signed sessions with HttpOnly cookies.</li><li>Visualizes 14-day commit activity, pull request statistics and a code health score out of 100.</li><li>Persists health-score history and displays repository score trends with smart insights.</li><li>Uses asynchronous GitHub API requests, pagination, ETags, rate-limit handling and optional Redis caching.</li></ul><div class="chips"><span class="chip">GitHub OAuth</span><span class="chip">React</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div><a class="project-link" href="https://github.com/prachichauhan006/devpulse-analyzer" target="_blank" rel="noopener">View source code on GitHub ↗</a></article>
+</div>
+<div class="more-projects"><p>Explore my other experiments, applications and learning projects.</p><a class="btn primary" href="https://github.com/prachichauhan006?tab=repositories" target="_blank" rel="noopener">Browse 20+ GitHub projects ↗</a></div>
+</section>
+<section id="experience" class="wrap reveal"><div class="section-kicker">Professional journey</div><h2 class="section-title">Experience</h2><p class="section-desc">Learning and contributing through hands-on engineering work.</p>
+<div class="timeline"><div class="timeline-item panel"><div class="date">FEB 2026 — PRESENT</div><h3>Backend Engineering · ContextAI Intelligence</h3><p>Contributing to backend quality and reliability through FastAPI testing, debugging, API validation and code-quality improvements. Working with Python, Pydantic, PostgreSQL, Celery and automated tests.</p></div></div>
+</section>
+<section id="education" class="wrap reveal"><div class="section-kicker">Education</div><h2 class="section-title">Academic background</h2><div class="edu-grid">
+<div class="panel"><div class="date">2023 — 2027 · EXPECTED</div><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow</p><p><b>CGPA: 7.6</b></p></div>
+<div class="panel"><div class="date">SCHOOL EDUCATION</div><h3>Class XII · 2023</h3><p>Dhampur Public School · 79%</p><h3 style="margin-top:18px">Class X · 2021</h3><p>M.R.S.R. Public High School · 82%</p></div>
+</div><div class="certs">
+<span class="cert">HackerRank · Python Intermediate</span>
+<span class="cert">NPTEL · Introduction to Programming Using Python</span>
+<span class="cert">Deloitte Australia · Cyber Job Simulation</span>
+<a class="cert" href="https://www.credly.com/badges/734b8198-dc9c-4545-b159-beddc0960782/linked_in_profile" target="_blank" rel="noopener">AWS Educate · Introduction to Generative AI ↗</a>
+</div></section>
+<section id="contact" class="wrap reveal"><div class="contact-box"><div class="section-kicker">Get in touch</div><h2 class="section-title">Let's build something <span class="gradient">great.</span></h2><p>Interested in backend engineering, AI applications or meaningful software projects? I'd be happy to connect.</p><div class="contact-links"><a class="btn primary" href="mailto:prachisisodia222@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/prachi-techvision/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/prachichauhan006" target="_blank" rel="noopener">GitHub ↗</a></div></div></section>
+</main>
+<footer><div class="wrap">Designed &amp; built by Prachi Chauhan · 2026</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const roles=["Python Backend Developer","AI Engineer in the making","Building AI-powered developer tools"];
+let roleIndex=0,charIndex=0,deleting=false;
+const typing=document.getElementById("typing");
+function typeRole(){const current=roles[roleIndex];typing.textContent=current.slice(0,charIndex);if(!deleting&&charIndex<current.length){charIndex++;setTimeout(typeRole,65)}else if(!deleting){deleting=true;setTimeout(typeRole,1250)}else if(charIndex>0){charIndex--;setTimeout(typeRole,28)}else{deleting=false;roleIndex=(roleIndex+1)%roles.length;setTimeout(typeRole,250)}}
+typeRole();
+const menu=document.getElementById("menu"),links=document.getElementById("links");
+menu.addEventListener("click",()=>links.classList.toggle("open"));
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("visible")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+if(window.THREE&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ const canvas=document.getElementById("scene"),renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+ const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(55,1,.1,100);camera.position.z=6;
+ const group=new THREE.Group();scene.add(group);
+ const mesh=new THREE.Mesh(new THREE.IcosahedronGeometry(1.65,1),new THREE.MeshBasicMaterial({color:0x5b9dff,wireframe:true,transparent:true,opacity:.45}));
+ const inner=new THREE.Mesh(new THREE.IcosahedronGeometry(.95,1),new THREE.MeshBasicMaterial({color:0xa78bfa,wireframe:true,transparent:true,opacity:.6}));
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(2.35,.012,8,120),new THREE.MeshBasicMaterial({color:0x69e0db,transparent:true,opacity:.7}));ring.rotation.x=1.1;group.add(mesh,inner,ring);
+ const count=650,positions=new Float32Array(count*3);for(let i=0;i<positions.length;i++)positions[i]=(Math.random()-.5)*22;
+ const geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.BufferAttribute(positions,3));
+ const stars=new THREE.Points(geo,new THREE.PointsMaterial({color:0x8eb8ff,size:.025,transparent:true,opacity:.65}));scene.add(stars);
+ function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();group.position.x=innerWidth>850?2.5:0;group.position.y=innerWidth>850?0:1.8;group.scale.setScalar(innerWidth>850?1:.72)}
+ resize();addEventListener("resize",resize);let t=0;
+ function animate(){requestAnimationFrame(animate);t+=.004;mesh.rotation.y=t*.8;mesh.rotation.x=t*.3;inner.rotation.y=-t;inner.rotation.z=t*.4;ring.rotation.z=t*.25;stars.rotation.y=t*.025;renderer.render(scene,camera)}
+ animate();
+}
+</script>
+</body></html>
